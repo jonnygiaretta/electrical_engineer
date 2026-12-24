@@ -31,11 +31,11 @@ The panel feeds the TP4056, which charges the cell. The boost converter raises t
 
 | Folder | Purpose |
 |---|---|
-| [`solar_project/docs`](solar_project/docs) | Project guide, schematics and pinout |
+| [`solar_project/docs`](solar_project/docs) | Wiring guide and pinout |
 | [`solar_project/hardware`](solar_project/hardware) | Bill of materials and hardware schematics |
 | `solar_project/media` | Reserved for photos and videos (empty for now) |
 
-The documents also cover later phases, and some describe Phase 1 as completed. The status table above is the current one.
+The documents also cover later phases that have not been built. The status table above is the current one.
 
 ## Next steps
 

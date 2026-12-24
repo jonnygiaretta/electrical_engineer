@@ -6,6 +6,6 @@ Documentation and hardware files for the [Solar Charger Project](../README.md).
 
 | Folder | Content |
 |---|---|
-| [`docs`](docs) | Project guide, schematics and pinout |
+| [`docs`](docs) | Wiring guide and pinout |
 | [`hardware`](hardware) | Bill of materials and hardware schematics |
 | `media` | Reserved for photos and videos (empty for now) |
